@@ -1,6 +1,6 @@
 /* Service worker: deixa o app funcionar offline.
    IMPORTANTE: ao publicar qualquer mudança, subir a versão abaixo (treino-v1 -> treino-v2). */
-const CACHE = 'treino-v1';
+const CACHE = 'treino-v2';
 const ARQUIVOS = [
   './',
   'index.html',

@@ -43,7 +43,7 @@ const App = (() => {
     const feito = Store.feitoHoje();
     const r = Store.resumo();
     tela.innerHTML = `
-      <h2>Olá, Rodrigo 👋</h2>
+      <h2>Olá, Thiago 👋</h2>
       <p class="ajuda">${feito
         ? 'Você já treinou hoje. Se quiser fazer mais, ótimo — mas o combinado já está cumprido.'
         : 'Uns 5 minutos por dia já fazem diferença. Vamos?'}</p>
