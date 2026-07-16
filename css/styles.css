@@ -1,0 +1,132 @@
+:root{
+  --roxo:#4338ca; --roxo-claro:#eef2ff; --texto:#1f2937; --cinza:#6b7280;
+  --borda:#e5e7eb; --fundo:#f6f7fb; --verde:#16a34a; --vermelho:#dc2626;
+  --raio:16px;
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+html,body{margin:0}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:var(--fundo); color:var(--texto);
+  font-size:17px; line-height:1.45;
+  padding-bottom:calc(74px + env(safe-area-inset-bottom));
+}
+
+/* ---------- topo ---------- */
+#topo{
+  position:sticky; top:0; z-index:5;
+  display:flex; align-items:center; gap:10px;
+  padding:calc(12px + env(safe-area-inset-top)) 16px 12px;
+  background:var(--roxo); color:#fff;
+}
+#topo h1{font-size:18px; margin:0; flex:1; font-weight:600}
+.voltar{
+  background:rgba(255,255,255,.18); color:#fff; border:0;
+  width:34px; height:34px; border-radius:10px; font-size:22px; line-height:1;
+}
+.ofensiva{font-size:14px; opacity:.95; white-space:nowrap}
+
+/* ---------- conteúdo ---------- */
+main{padding:16px; max-width:620px; margin:0 auto}
+h2{font-size:20px; margin:0 0 4px}
+p.ajuda{color:var(--cinza); margin:0 0 16px; font-size:15px}
+
+.cartao{
+  background:#fff; border:1px solid var(--borda); border-radius:var(--raio);
+  padding:16px; margin-bottom:12px;
+}
+.cartao h3{margin:0 0 4px; font-size:17px}
+.cartao p{margin:0; color:var(--cinza); font-size:14px}
+
+button.grande{
+  display:block; width:100%; border:0; border-radius:var(--raio);
+  background:var(--roxo); color:#fff; font-size:18px; font-weight:600;
+  padding:16px; margin-top:8px;
+}
+button.grande.secundario{background:#fff; color:var(--roxo); border:2px solid var(--roxo)}
+button:active{transform:scale(.98)}
+button:disabled{opacity:.5}
+
+/* lista de treinos */
+.treino{
+  display:flex; align-items:center; gap:14px; width:100%; text-align:left;
+  background:#fff; border:1px solid var(--borda); border-radius:var(--raio);
+  padding:14px; margin-bottom:10px; font:inherit; color:inherit;
+}
+.treino .emoji{font-size:28px; width:44px; height:44px; flex:none;
+  display:grid; place-items:center; background:var(--roxo-claro); border-radius:12px}
+.treino b{display:block; font-size:16px}
+.treino small{color:var(--cinza); font-size:13px}
+.treino .nivel{margin-left:auto; font-size:12px; color:var(--roxo); font-weight:600; white-space:nowrap}
+
+/* ---------- exercício ---------- */
+.barra{height:8px; background:var(--borda); border-radius:99px; overflow:hidden; margin-bottom:16px}
+.barra i{display:block; height:100%; background:var(--roxo); transition:width .3s}
+
+.pergunta{
+  background:#fff; border:1px solid var(--borda); border-radius:var(--raio);
+  padding:22px 16px; text-align:center; margin-bottom:16px;
+}
+.enunciado{font-size:15px; color:var(--cinza); margin:0 0 12px}
+.sequencia{font-size:26px; font-weight:700; letter-spacing:1px; word-spacing:6px}
+.memoria-numero{font-size:44px; font-weight:700; letter-spacing:6px}
+
+.opcoes{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+.opcoes.uma{grid-template-columns:1fr}
+.opcao{
+  background:#fff; border:2px solid var(--borda); border-radius:var(--raio);
+  padding:18px 8px; font-size:20px; font-weight:600; color:var(--texto);
+  min-height:64px; display:grid; place-items:center;
+}
+.opcao.certa{border-color:var(--verde); background:#f0fdf4; color:var(--verde)}
+.opcao.errada{border-color:var(--vermelho); background:#fef2f2; color:var(--vermelho)}
+
+.resposta{
+  margin-top:14px; padding:14px; border-radius:var(--raio); font-size:15px;
+  background:var(--roxo-claro);
+}
+.resposta b{display:block; margin-bottom:2px}
+
+input.campo{
+  width:100%; padding:16px; font-size:24px; text-align:center; font-weight:700;
+  border:2px solid var(--borda); border-radius:var(--raio);
+}
+
+svg.figura{width:100%; height:auto; max-width:110px}
+.opcao svg.figura{max-width:70px}
+.linha-figuras{display:flex; align-items:center; justify-content:center; gap:8px; flex-wrap:wrap}
+.linha-figuras .interrogacao{font-size:34px; font-weight:700; color:var(--roxo)}
+
+.grade-simbolos{
+  display:grid; grid-template-columns:repeat(6,1fr); gap:6px; font-size:22px; text-align:center;
+}
+
+/* ---------- fim / progresso ---------- */
+.placar{text-align:center; padding:24px 0}
+.placar .nota{font-size:52px; font-weight:800; color:var(--roxo)}
+.placar .frase{color:var(--cinza)}
+
+.numeros{display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px}
+.numero{background:#fff; border:1px solid var(--borda); border-radius:var(--raio); padding:14px; text-align:center}
+.numero b{display:block; font-size:26px; color:var(--roxo)}
+.numero small{color:var(--cinza)}
+
+.semana{display:flex; gap:6px; justify-content:space-between; margin-top:8px}
+.semana div{flex:1; text-align:center; font-size:11px; color:var(--cinza)}
+.semana i{display:block; height:34px; border-radius:8px; background:var(--borda); margin-bottom:4px}
+.semana i.ok{background:var(--roxo)}
+
+/* ---------- menu de baixo ---------- */
+#menu-baixo{
+  position:fixed; left:0; right:0; bottom:0; z-index:5;
+  display:flex; background:#fff; border-top:1px solid var(--borda);
+  padding-bottom:env(safe-area-inset-bottom);
+}
+#menu-baixo button{
+  flex:1; background:none; border:0; padding:10px 0 12px;
+  font-size:11px; color:var(--cinza); font-family:inherit;
+}
+#menu-baixo button span{display:block; font-size:22px; line-height:1.2}
+#menu-baixo button.ativo{color:var(--roxo); font-weight:600}
+body.focado #menu-baixo{display:none}
+body.focado{padding-bottom:16px}
